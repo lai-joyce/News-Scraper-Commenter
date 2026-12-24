@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/lai-joyce/News-Scraper-Commenter#readme",
   "dependencies": {
-    "axios": "^1.12.2",
+    "axios": "^1.22.0",
     "body-parser": "^1.20.6",
     "cheerio": "^1.0.0-rc.12",
     "dotenv": "^16.6.1",
